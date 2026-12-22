@@ -39,16 +39,6 @@ A desktop application that helps a small shop keep track of its customers, recor
 - **Database:** SQLite
 - **Libraries:** Python standard library only
 
-## Getting started
-
-```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-cd YOUR-REPO
-python cms.py
-```
-
-The database file `shop_cms.db` is created automatically on first run. On some Linux systems you need to install Tkinter first, for example `sudo apt install python3-tk`.
-
 ## Database structure
 
 - `customers`: `customer_id`, `name`, `address`, `phone`
