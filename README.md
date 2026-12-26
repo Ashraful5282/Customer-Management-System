@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 # Customer Management System
 
 A desktop application that helps a small shop keep track of its customers, record what they buy and see who its best customers are. It is built with Python, Tkinter and SQLite, and runs locally without an internet connection or a database server.
@@ -58,3 +59,17 @@ One customer can have many purchases.
 - Printable invoices
 - User login
 - Sales reports by date range
+=======
+Things I got in my Mind I will Write here....
+
+Interviewers common questions..
+- tell me about yourself.
+- what are you currently doing.
+- why will we hire you.
+- will you dedicated to our company.
+- what is your salary expectation.
+
+my doing.
+- I will show them how I will dedicate to their company. (Can build a project about their company.)
+- Well focused.
+>>>>>>> Stashed changes
